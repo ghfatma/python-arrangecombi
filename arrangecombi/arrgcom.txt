@@ -1,0 +1,2 @@
+Arrangement et Combinaison de 8/5 sont: A=20.0  C=56.0
+Arrangement et Combinaison de 5/2 sont: A=0.3333333333333333  C=10.0
